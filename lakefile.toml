@@ -1,0 +1,10 @@
+name = "binary_search_formal"
+version = "0.1.0"
+defaultTargets = ["binary_search_formal"]
+
+[[lean_lib]]
+name = "BinarySearchFormal"
+
+[[lean_exe]]
+name = "binary_search_formal"
+root = "Main"
